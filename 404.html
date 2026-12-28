@@ -1,40 +1,28 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
-    <meta charset="utf-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
     <meta name="google-site-verification" content="8bfOUcbFzkFZd7nHgn9qZjZ59FWTWk6wn8WkJ_rl9Gc" />
     <meta name="msvalidate.01" content="D42EF08139CBEE4978D6886237A12B28" />
     <meta name="yandex-verification" content="329a13bf3bb9076d" />
-    <meta name="description"
-        content="Você se perdeu na vastidão da internet? Não se preocupe, estou aqui para ajudar! A URL correta é: https://github.com/KillovSky/Iris">
-    <meta name="keywords"
-        content="404, robot, bot, whatsapp, chatbot, languages, games, stickers, commands, otaku, gamer, adult, help, automate, javascript, html, shell, css, python, json, opensource, adapt, iris">
-    <meta name="author" content="KillovSky">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta property="og:image" content="https://killovsky.github.io/Nurse.jpg">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Domain - Projeto Íris">
-    <meta property="og:description"
-        content="Parece que você se perdeu! Não se preocupe, estou aqui para ajudar.">
-    <meta property="og:url" content="https://killovsky.github.io/404.html">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@killovskye">
-    <meta name="twitter:title" content="Domain - Projeto Íris">
-    <meta name="twitter:description"
-        content="Parece que você se perdeu! Não se preocupe, estou aqui para ajudar.">
-    <meta name="twitter:image" content="https://killovsky.github.io/Nurse.jpg">
-    <title>Olá! Bem-vindo!</title>
-    <script>
-        if (window.top !== window.self) {
-            window.top.location.href = 'https://killovsky.github.io/index.html';
-        } else {
-            window.location.href = 'index.html';
-        }
-    </script>
+<title>Você se perdeu? | KillovSky</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Ubuntu+Mono&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>if (window.top !== window.self) window.top.location.href = 'https://killovsky.github.io/';</script>
+<script type="module" src="/assets/js/404.js"></script>
 </head>
-
 <body>
+<main class="window terminal">
+  <h1>visitante@killovsky: ~</h1>
+  <div class="body">
+    <p>$ cd <span id="path"></span><br>bash: cd: Arquivo ou diretório não encontrado</p>
+    <p id="message">Parece que você se perdeu! Não se preocupe, estou aqui para ajudar.</p>
+    <p hidden>Você quis dizer <a id="guess" href="/"></a>?</p>
+    <p>$ ls projetos/<br><span id="list"></span></p>
+    <p>$ <a href="/">cd ~ (voltar para o início)</a></p>
+  </div>
+</main>
 </body>
-
 </html>
